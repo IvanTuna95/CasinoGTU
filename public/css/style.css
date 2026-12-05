@@ -372,7 +372,7 @@ button {
 
 .redes-navbar .dev-social a {
     color: #ffffff !important;
-    font-size: 28px !important; /* Fuerza el tamaño grande sobre la plantilla */
+    font-size: 28px !important; 
     line-height: 1 !important;
     display: inline-flex;
     align-items: center;
